@@ -4,6 +4,8 @@ The app for the DevFest Kisumu 2026 workshop, "Engineering memory-performant And
 Android app smaller and faster with the Android CLI, Google's Android skills and an AI agent, then
 prove it with numbers.
 
+Slides: [speakerdeck.com/wangerekaharun/kisumu-workshop](https://speakerdeck.com/wangerekaharun/kisumu-workshop)
+
 ## Why this matters
 
 Tuning R8 keep rules, baseline profiles, hunting memory leaks and tracing slow starts used to need
